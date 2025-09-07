@@ -1,0 +1,28 @@
+.joke-card {
+  background-color: #1a1a2e; 
+  color: #ffffff; 
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid #4a90e2; 
+  box-shadow: 0 0 10px rgba(74, 144, 226, 0.5); 
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.joke-card:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 0 15px rgba(74, 144, 226, 0.8);
+}
+
+.joke-setup {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #a4c6ff; 
+  margin-bottom: 1rem;
+}
+
+.joke-punchline {
+  font-size: 1.1rem;
+  color: #ffe81f; 
+  font-style: italic;
+}
