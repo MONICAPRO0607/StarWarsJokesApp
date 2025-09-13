@@ -15,7 +15,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: url('../../public/assets/galaxia.png') no-repeat center center/cover;
+  background: url('../../assets/galaxia.png') no-repeat center center/cover;
   opacity: 0.3; 
   animation: galaxyZoom 60s infinite alternate linear;
   z-index: 0; 

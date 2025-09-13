@@ -49,7 +49,7 @@ const StarWarsInfo = () => {
 
       {vehicle && (
         <div className="star-wars-vehicle-card">
-          <h3>🚀 Vehículo de la Galaxia</h3>
+          <h3>🚀 Vehículo que puedes encontrar en la Galaxia</h3>
           <p className="vehicle-name">{vehicle.name}</p>
           {vehicle.image && (
             <img src={vehicle.image} alt={vehicle.name} className="vehicle-image" />
